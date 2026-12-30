@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lulu AI</title>
+<style>
+body {
+  background: #101326;
+  color: white;
+  font-family: Arial;
+  text-align: center;
+  padding: 30px;
+}
+h1 { color: #a78bfa; }
+button {
+  background: #8057ff;
+  color: white;
+  border: 0;
+  padding: 18px 30px;
+  border-radius: 15px;
+  font-size: 20px;
+}
+</style>
+</head>
+<body>
+
+<h1>لولو AI 🤖</h1>
+<p>أهلاً! أنا لولو، مساعدتك الصوتية.</p>
+
+<button onclick="speak()">تكلمي يا لولو</button>
+
+<script>
+function speak() {
+  const msg = new SpeechSynthesisUtterance(
+    "أهلاً! أنا لولو، كيف أقدر أساعدك؟"
+  );
+  msg.lang = "ar-SA";
+  speechSynthesis.speak(msg);
+}
+</script>
+
+</body>
+</html>
